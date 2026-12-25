@@ -1,7 +1,7 @@
 public class MovieTicketTest {
 
     private static void check(String name, boolean ok) {
-        System.out.println((ok ? "PASS: " : "FAIL: ") + name);
+        System.out.println((ok ? "Pass: " : "Fail: ") + name);
     }
 
     public static void main(String[] args) {
@@ -11,7 +11,7 @@ public class MovieTicketTest {
 
         Cinema cinema = new Cinema(2);
 
-        System.out.println("=== Normal cases ===");
+        System.out.println("Normal cases");
 
         check("Title is saved",
                 first.getMovieTitle().equals("Dune"));
@@ -51,7 +51,7 @@ public class MovieTicketTest {
         check("Average price is 2500",
                 cinema.averagePrice() == 2500);
 
-        System.out.println("\n=== Boundary cases ===");
+        System.out.println("\nBoundary cases");
 
         MovieTicket extra = new MovieTicket("Arrival", 1, 1000);
 
@@ -86,7 +86,7 @@ public class MovieTicketTest {
         check("Cannot remove from empty cinema",
                 !empty.removeById(first.getId()));
 
-        System.out.println("\n=== Invalid cases ===");
+        System.out.println("\nInvalid cases");
 
         try {
             new MovieTicket("   ", 5);

@@ -7,13 +7,13 @@ public class Main {
         MovieTicket second = new MovieTicket("Interstellar", 10);
         MovieTicket third = new MovieTicket("Inception", 5, 1800);
 
-        System.out.println("=== 1. Empty cinema ===");
+        System.out.println("Empty cinema");
 
         cinema.printAll();
 
         System.out.println("Average price: " + cinema.averagePrice() + " KZT");
 
-        System.out.println("\n=== 2. Adding tickets ===");
+        System.out.println("\nAdding tickets");
 
         System.out.println("Added Dune: " + cinema.addTicket(first));
         System.out.println("Added Interstellar: " + cinema.addTicket(second));
@@ -25,7 +25,7 @@ public class Main {
 
         cinema.printAll();
 
-        System.out.println("\n=== 3. Booking ===");
+        System.out.println("\nBooking");
 
         System.out.println("Movie: " + first.getMovieTitle()
                 + ", seat: " + first.getSeatNumber());
@@ -37,7 +37,7 @@ public class Main {
         System.out.println("Cancellation successful: " + first.cancelBooking());
         System.out.println("Available again: " + first.isAvailable());
 
-        System.out.println("\n=== 4. Prices ===");
+        System.out.println("\nPrices");
 
         second.applyDiscount(20);
 
@@ -49,7 +49,7 @@ public class Main {
         System.out.println("New Inception price: " + third.getPrice() + " KZT");
         System.out.println("Average price: " + cinema.averagePrice() + " KZT");
 
-        System.out.println("\n=== 5. Search and removal ===");
+        System.out.println("\nSearch and remove");
 
         int id = second.getId();
 
@@ -57,7 +57,7 @@ public class Main {
         System.out.println("Removed ID " + id + ": " + cinema.removeById(id));
         System.out.println("Still in cinema: " + (cinema.findById(id) != null));
 
-        System.out.println("\n=== 6. Validation ===");
+        System.out.println("\nValidation");
 
         try {
             first.setPrice(-500);
